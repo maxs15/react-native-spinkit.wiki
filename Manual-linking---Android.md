@@ -1,4 +1,4 @@
-#### In `android/build.gradle` add the jitpack repository to your project.
+##### In ``android/build.gradle`` add the jitpack repository to your project.
 
 ```diff
 allprojects {
@@ -16,7 +16,7 @@ allprojects {
 }
 ```
 
-#### In `android/app/build.gradle`, add the react-native-spinkit dependency
+##### In `android/app/build.gradle`, add the react-native-spinkit dependency
 ```diff
 dependencies {
 +    compile project(':react-native-spinkit')
@@ -26,14 +26,14 @@ dependencies {
 }
 ```
 
-#### In `android/settings.gradle`
+##### In `android/settings.gradle`
 ```diff
 include ':app'
 + include ':react-native-spinkit'
 + project(':react-native-spinkit').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-spinkit/android')
 ```
 
-#### In `android/app/src/main/java/com/example/MainActivity.java`, add the `RNSpinkitPackage` dependency.
+##### In `android/app/src/main/java/com/example/MainActivity.java`, add the `RNSpinkitPackage` dependency.
 ```diff
 import com.facebook.react.ReactActivity;
 import com.facebook.react.ReactPackage;
