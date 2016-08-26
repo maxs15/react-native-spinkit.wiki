@@ -33,7 +33,7 @@ include ':app'
 + project(':react-native-spinkit').projectDir = new File(rootProject.projectDir, '../node_modules/react-native-spinkit/android')
 ```
 
-##### In `android/app/src/main/java/com/example/MainActivity.java`, add the `RNSpinkitPackage` dependency.
+##### In `android/app/src/main/java/com/example/MainApplication.java`, add the `RNSpinkitPackage` dependency.
 ```diff
 import com.facebook.react.ReactActivity;
 import com.facebook.react.ReactPackage;
@@ -43,7 +43,7 @@ import com.facebook.react.shell.MainReactPackage;
 import java.util.Arrays;
 import java.util.List;
 
-public class MainActivity extends ReactActivity {
+public class MainApplication extends Application implements ReactApplication {
 
     ...
     
